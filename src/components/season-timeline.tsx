@@ -61,7 +61,7 @@ export function SeasonTimeline() {
           <p className="mt-1.5 max-w-prose text-sm leading-relaxed text-muted-foreground">
             {step.detail}
           </p>
-          {(() => {
+          {!step.ongoing && (() => {
             const { date, location } = resolveDate(step);
             return (
               <>
