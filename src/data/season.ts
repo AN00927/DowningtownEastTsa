@@ -58,11 +58,31 @@ export const seasonSteps: SeasonStep[] = [
     date: "",
   },
   {
+    window: "December",
+    title: "Regional registration",
+    detail:
+      "The chapter registers everyone for the Regional Conference. Lock in your events and team before it closes, because you cannot be added after.",
+    // patsa.org/conferences_and_events/regional_conferences/regionfive/
+    date: "December 8–16, 2026",
+    critical: true,
+  },
+  {
     window: "January",
     title: "Early submissions open and close",
     detail:
-      "Events with work submitted ahead of the conference open a portal for about a week. Miss it and the entry does not score.",
-    date: "",
+      "Events with work submitted ahead of the conference upload it through the pre-submission portal. Miss the window and the entry does not score.",
+    // Region 5 "Pre submission" window, from
+    // patsa.org/conferences_and_events/regional_conferences/regionfive/
+    date: "January 4–7, 2027",
+    critical: true,
+  },
+  {
+    window: "January",
+    title: "Online testing",
+    detail:
+      "Events with a test take it online at school ahead of the conference. Check with your advisor which day your event tests.",
+    // patsa.org/conferences_and_events/regional_conferences/regionfive/
+    date: "January 11–12, 2027",
     critical: true,
   },
   {
