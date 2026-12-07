@@ -545,8 +545,9 @@ export default function HomePage() {
             <p className="mt-10 flex items-start gap-2.5 rounded-[6px] border border-dashed px-4 py-3 text-sm text-muted-foreground">
               <CalendarClock className="mt-0.5 size-4 shrink-0" aria-hidden />
               <span>
-                PA-TSA publishes exact regional dates and deadlines soon. Check
-                with an officer before relying on any date here.
+                Dates come from PA-TSA&rsquo;s Region 5 and State Conference
+                pages. They can change, so check with an officer if a date
+                looks off.
               </span>
             </p>
           </Reveal>

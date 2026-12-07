@@ -2,14 +2,16 @@
 // The season, month by month: what happens when, and what a student has to do
 // about it.
 //
-// Source: the PA-TSA advisor timeline at
-// <https://www.patsa.org/membership/advisor_timeline/>, which publishes the
-// rhythm of the season but not exact dates.
+// Sources: the PA-TSA advisor timeline at
+// <https://www.patsa.org/membership/advisor_timeline/> for the rhythm of the
+// season, and for exact dates the Region 5 page
+// <https://www.patsa.org/conferences_and_events/regional_conferences/regionfive/>
+// and the State Conference page
+// <https://www.patsa.org/conferences_and_events/state_conference/>.
 //
-// PA-TSA posts exact regional dates and deadlines once the season is set. When
-// they do, fill in `date` on the relevant steps. A step with an empty `date`
-// renders an "announced soon" note instead of a date, so nothing here ever
-// shows a deadline the chapter has not confirmed.
+// Each new season, re-check those pages and update `date` on every step. A
+// step with an empty `date` renders an "announced soon" note instead of a
+// date, so nothing here ever shows a deadline the chapter has not confirmed.
 // ---------------------------------------------------------------------------
 
 export interface SeasonStep {
@@ -32,6 +34,11 @@ export interface SeasonStep {
   conference?: string;
   /** True for the steps a student can miss and be shut out of competing. */
   critical?: boolean;
+  /**
+   * True for a stretch of work with no deadline of its own (e.g. "Build and
+   * prepare"). Shows no date line at all instead of "announced soon".
+   */
+  ongoing?: boolean;
 }
 
 export const seasonSteps: SeasonStep[] = [
@@ -56,6 +63,7 @@ export const seasonSteps: SeasonStep[] = [
     detail:
       "Event lists are final by now. Read your rules, start your portfolio, and get build work underway.",
     date: "",
+    ongoing: true,
   },
   {
     window: "December",
@@ -97,8 +105,10 @@ export const seasonSteps: SeasonStep[] = [
     window: "February - March",
     title: "State registration and rooming",
     detail:
-      "If you advanced, registration, hotel rooming lists, medical forms, and fees are all due in this window.",
-    date: "",
+      "If you advanced, State event registration and hotel reservations are both due. Your advisor will tell you when medical forms and fees are due.",
+    // State Conference "Deadlines", from
+    // patsa.org/conferences_and_events/state_conference/
+    date: "March 1, 2027",
     critical: true,
   },
   {
