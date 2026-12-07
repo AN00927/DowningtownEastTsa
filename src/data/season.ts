@@ -112,6 +112,17 @@ export const seasonSteps: SeasonStep[] = [
     critical: true,
   },
   {
+    window: "March - April",
+    title: "State early submissions",
+    detail:
+      "Events with work submitted ahead of States upload it through the pre-submission portal. Miss the window and the entry does not score.",
+    // State Conference "Early Submission Window", still TBD on
+    // patsa.org/conferences_and_events/state_conference/ as of December 7,
+    // 2026. Fill in once posted.
+    date: "",
+    critical: true,
+  },
+  {
     window: "April",
     title: "State Conference",
     detail:
