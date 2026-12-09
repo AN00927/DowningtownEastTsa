@@ -24,7 +24,7 @@ export const quickLinks: ResourceLink[] = [
 export const prepGuide: ResourceLink = {
   title: "TSA Master Document",
   description:
-    "One document that walks you through how to read the national rules, how to plan for your event, and the timelines for each category.",
+    "One document that breaks down every event: team size, what to submit early, what happens on-site, how it is scored, and a checklist to prep with.",
   href: "https://docs.google.com/document/d/12mVzRWncu57GdFDWyE2DUXy8j9P1WmOO6otHRT_FNQQ/edit?usp=sharing",
 };
 
