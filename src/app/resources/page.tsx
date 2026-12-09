@@ -25,10 +25,9 @@ export const metadata: Metadata = {
 };
 
 // Clear, real labels for the quick links (matched in data order, so this array
-// and `quickLinks` have to stay the same length). The old site just shouted
-// "READ! READ! READ!"; these say what each link actually is.
+// and `quickLinks` have to stay the same length).
 const quickLinkLabels = [
-  "Event Matrix",
+  "Read Read Read (Regionals)",
   "Competition Rules",
   "PA TSA site",
   "National TSA site",

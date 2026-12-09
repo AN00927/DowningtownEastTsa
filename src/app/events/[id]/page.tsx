@@ -103,6 +103,13 @@ export default async function EventDetailPage({ params }: Props) {
 
           <p className="mt-8 text-lg text-foreground">{event.blurb}</p>
 
+          {event.notAtRegionals && (
+            <p className="mt-4 rounded-[var(--radius-base)] border border-l-4 border-l-accent bg-card p-4 text-sm text-foreground shadow-soft">
+              Not held at the Region 5 conference this season. Talk to your
+              advisor about competing at States.
+            </p>
+          )}
+
           <p className="mt-4 text-sm text-muted-foreground">
             This is a short summary. Always check the official TSA rules for the
             full event requirements before you compete.

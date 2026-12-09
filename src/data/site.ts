@@ -7,6 +7,8 @@ export const site = {
   schoolName: "Downingtown East High School",
   chapterName: "Downingtown East TSA",
   shortName: "DE TSA",
+  // The PA-TSA region the chapter competes in. Shown in the header and hero.
+  region: "PA-TSA Region 5",
   tagline:
     "Use this website as a resource to prepare and be successful in your event this year!",
   description:
