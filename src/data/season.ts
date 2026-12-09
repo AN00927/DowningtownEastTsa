@@ -78,10 +78,10 @@ export const seasonSteps: SeasonStep[] = [
     window: "January",
     title: "Early submissions open and close",
     detail:
-      "Events with work submitted ahead of the conference upload it through the pre-submission portal. Miss the window and the entry does not score.",
+      "Events with work submitted ahead of the conference upload it through the pre-submission portal. Portfolios must be PDFs named eventname_RegionalIDNumber. Miss the window and the entry does not score.",
     // Region 5 "Pre submission" window, from
     // patsa.org/conferences_and_events/regional_conferences/regionfive/
-    date: "January 4–7, 2027",
+    date: "January 4 (8:00 am) – January 7 (9:59 pm), 2027",
     critical: true,
   },
   {
@@ -97,7 +97,7 @@ export const seasonSteps: SeasonStep[] = [
     window: "January",
     title: "Regional Conference",
     detail:
-      "Every qualifying event runs here. Place well enough and you advance to States.",
+      "Most events are judged on-site here; a few are judged only from early submissions or the at-school test. Check the READ READ READ for your event. Place well enough and you advance to States.",
     date: "",
     conference: "Regional Conference",
   },

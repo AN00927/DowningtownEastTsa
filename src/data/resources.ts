@@ -11,7 +11,10 @@ export interface ResourceLink {
 }
 
 export const quickLinks: ResourceLink[] = [
-  { title: "Event Matrix Sheet", description: "Read, read, read! See every event in one place.", href: "https://docs.google.com/spreadsheets/d/1LujA8mBb6KnGgRgiLvnko_hF2JCtm7rZQYBLj1IHOKE/edit?usp=sharing" },
+  // PA-TSA's "High School READ READ READ" for Region 5, linked from
+  // patsa.org/conferences_and_events/regional_conferences/regionfive/. Swap the
+  // link each season when the region posts the new one.
+  { title: "High School READ READ READ", description: "PA-TSA's Region 5 guide for regionals: what to submit, bring, and expect for each event.", href: "https://docs.google.com/document/d/14itmZeyzfuDxVOxL-ATb3utm0eToRCeRo8ic9im2Q2U/edit?usp=sharing" },
   { title: "Current Competition Rules", description: "The rules and regulations for this year's events.", href: "https://drive.google.com/drive/folders/1JiI5r_jGeRLOsyFhgjqsp32m5qyXXAta?usp=drive_link" },
   { title: "Pennsylvania TSA Website", description: "Our state TSA website.", href: "https://patsa.org" },
   { title: "National TSA Website", description: "The national TSA website.", href: "https://tsaweb.org" },

@@ -55,6 +55,9 @@ export interface TsaEvent {
   /** Optional card photo under /public (e.g. "/events/coding.jpg").
       When omitted, the card shows a designed category visual. */
   image?: string;
+  /** Not on PA-TSA's Region 5 "High School READ READ READ" this season, so it
+      is not held at our Regional Conference. Recheck each season. */
+  notAtRegionals?: boolean;
 }
 
 /** Convenience: an event counts as "individual" only when it is strictly solo. */
@@ -70,7 +73,7 @@ export function teamSizeLabel(e: TsaEvent): string {
 
 export const events: TsaEvent[] = [
   // --- Creative & Design ---------------------------------------------------
-  { id: "animatronics", name: "Animatronics", category: "Creative & Design", scope: "national", teamMin: 2, teamMax: 3, blurb: "Design and build a mechanical device that uses sound, lights, and movement to tell a story.", image: "/events/animatronics.jpg" },
+  { id: "animatronics", name: "Animatronics", category: "Creative & Design", scope: "national", teamMin: 2, teamMax: 3, blurb: "Design and build a mechanical device that uses sound, lights, and movement to tell a story.", image: "/events/animatronics.jpg", notAtRegionals: true },
   { id: "architectural-design", name: "Architectural Design", category: "Creative & Design", scope: "national", teamMin: 1, teamMax: 4, blurb: "Develop architectural plans and a physical model, then present your design solution.", image: "/events/architectural-design.jpg" },
   { id: "board-game-design", name: "Board Game Design", category: "Creative & Design", scope: "national", teamMin: 2, teamMax: 4, blurb: "Design, build, and package an original, fully playable board game.", image: "/events/board-game-design.jpg" },
   { id: "childrens-stories", name: "Children's Stories", category: "Creative & Design", scope: "national", teamMin: 1, teamMax: 6, blurb: "Write and illustrate an original children's story with supporting documentation.", image: "/events/childrens-stories.jpg" },
@@ -84,13 +87,13 @@ export const events: TsaEvent[] = [
   { id: "webmaster", name: "Webmaster", category: "Creative & Design", scope: "national", teamMin: 1, teamMax: 6, blurb: "Design, build, and launch a website that addresses the annual challenge.", image: "/events/webmaster.jpg" },
 
   // --- Engineering & Technology (incl. computing / robotics) ---------------
-  { id: "artificial-intelligence", name: "Artificial Intelligence", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 2, blurb: "Take a test on AI concepts, then solve an on-site problem using generative AI tools.", image: "/events/artificial-intelligence.jpg" },
-  { id: "automated-manufacturing-systems", name: "Automated Manufacturing Systems", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 3, blurb: "Engineer and prototype a sensor-based automated system that solves a production problem.", image: "/events/automated-manufacturing-systems.jpg" },
+  { id: "artificial-intelligence", name: "Artificial Intelligence", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 2, blurb: "Take a test on AI concepts, then solve an on-site problem using generative AI tools.", image: "/events/artificial-intelligence.jpg", notAtRegionals: true },
+  { id: "automated-manufacturing-systems", name: "Automated Manufacturing Systems", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 3, blurb: "Engineer and prototype a sensor-based automated system that solves a production problem.", image: "/events/automated-manufacturing-systems.jpg", notAtRegionals: true },
   { id: "cad-architecture", name: "CAD Architecture", category: "Engineering & Technology", scope: "national", teamMin: 1, teamMax: 1, blurb: "Produce architectural technical drawings using computer-aided design tools.", image: "/events/cad-architecture.jpg" },
   { id: "cad-engineering", name: "CAD Engineering", category: "Engineering & Technology", scope: "national", teamMin: 1, teamMax: 1, blurb: "Create 3D engineering representations using computer-aided design tools.", image: "/events/cad-engineering.jpg" },
-  { id: "cybersecurity", name: "Cybersecurity", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 4, blurb: "Identify security breaches through Capture-the-Flag style challenges.", image: "/events/cybersecurity.jpg" },
+  { id: "cybersecurity", name: "Cybersecurity", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 4, blurb: "Identify security breaches through Capture-the-Flag style challenges.", image: "/events/cybersecurity.jpg", notAtRegionals: true },
   { id: "dragster-design", name: "Dragster Design", category: "Engineering & Technology", scope: "national", teamMin: 1, teamMax: 1, blurb: "Design and build a CO2-powered dragster that meets the annual design problem.", image: "/events/dragster-design.jpg" },
-  { id: "drone-challenge", name: "Drone Challenge (UAV)", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 6, blurb: "Design, build, and fly an unmanned aerial vehicle through a series of tasks.", image: "/events/drone-challenge.jpg" },
+  { id: "drone-challenge", name: "Drone Challenge (UAV)", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 6, blurb: "Design, build, and fly an unmanned aerial vehicle through a series of tasks.", image: "/events/drone-challenge.jpg", notAtRegionals: true },
   { id: "engineering-design", name: "Engineering Design", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 4, blurb: "Engineer a solution to the annual grand-challenge theme and document the process.", image: "/events/engineering-design.jpg" },
   { id: "flight-endurance", name: "Flight Endurance", category: "Engineering & Technology", scope: "national", teamMin: 1, teamMax: 1, blurb: "Construct a rubber-band-powered model aircraft for maximum flight time.", image: "/events/flight-endurance.jpg" },
   { id: "hybrid-racer-xl", name: "Hybrid Racer XL", category: "Engineering & Technology", scope: "national", teamMin: 2, teamMax: 4, blurb: "Design, build, and race a dual-powered (solar and battery) model car.", image: "/events/hybrid-racer-xl.jpg" },
@@ -111,7 +114,7 @@ export const events: TsaEvent[] = [
   { id: "debating-technological-issues", name: "Debating Technological Issues", category: "Media & Communication", scope: "national", teamMin: 2, teamMax: 2, blurb: "Research and debate both sides of the annual technological topic.", image: "/events/debating-technological-issues.jpg" },
   { id: "digital-video-production", name: "Digital Video Production", category: "Media & Communication", scope: "national", teamMin: 1, teamMax: 6, blurb: "Produce a short video on the annual theme with a documentation portfolio.", image: "/events/digital-video-production.jpg" },
   { id: "extemporaneous-speech", name: "Extemporaneous Speech", category: "Media & Communication", scope: "national", teamMin: 1, teamMax: 1, blurb: "Deliver a 3 to 5 minute impromptu speech on a drawn topic.", image: "/events/extemporaneous-speech.jpg" },
-  { id: "on-demand-video", name: "On Demand Video", category: "Media & Communication", scope: "national", teamMin: 2, teamMax: 6, blurb: "Create a 60-second film on a surprise theme within 36 hours.", image: "/events/on-demand-video.jpg" },
+  { id: "on-demand-video", name: "On Demand Video", category: "Media & Communication", scope: "national", teamMin: 2, teamMax: 6, blurb: "Create a 60-second film on a surprise theme within 36 hours.", image: "/events/on-demand-video.jpg", notAtRegionals: true },
   { id: "prepared-presentation", name: "Prepared Presentation", category: "Media & Communication", scope: "national", teamMin: 1, teamMax: 1, blurb: "Give a 3 to 5 minute prepared speech on the annual conference theme.", image: "/events/prepared-presentation.jpg" },
   { id: "stem-mass-media", name: "STEM Mass Media", category: "Media & Communication", scope: "national", teamMin: 2, teamMax: 3, blurb: "Cover the annual news story as a video broadcast, then as a written digital article.", image: "/events/stem-mass-media.jpg" },
   { id: "vlogging", name: "Vlogging", category: "Media & Communication", scope: "national", teamMin: 2, teamMax: 6, blurb: "Create a vlog series that brings the annual technology theme to life.", image: "/events/vlogging.jpg" },
@@ -122,11 +125,11 @@ export const events: TsaEvent[] = [
   { id: "technology-bowl", name: "Technology Bowl", category: "Academic & Competition", scope: "national", teamMin: 3, teamMax: 3, blurb: "Compete in an objective test plus a head-to-head quiz on TSA content standards.", image: "/events/technology-bowl.jpg" },
 
   // --- Pennsylvania-only events (PA-TSA Competitive Events 2026 rulebook) ---
-  { id: "battling-bots", name: "Battling Bots", category: "Engineering & Technology", scope: "pa", teamMin: 2, teamMax: 6, blurb: "Build a remote-controlled bot and face off in a gladiator-style tournament. (PA-only event.)", image: "/events/battling-bots.jpg" },
+  { id: "battling-bots", name: "Battling Bots", category: "Engineering & Technology", scope: "pa", teamMin: 2, teamMax: 6, blurb: "Build a remote-controlled bot and face off in a gladiator-style tournament. (PA-only event.)", image: "/events/battling-bots.jpg", notAtRegionals: true },
   { id: "logo-design", name: "Logo Design", category: "Creative & Design", scope: "pa", teamMin: 1, teamMax: 1, blurb: "Design a screen-printable logo for PA-TSA merchandise. (PA-only event.)", image: "/events/logo-design.jpg" },
-  { id: "materials-process", name: "Materials Processes", category: "Engineering & Technology", scope: "pa", teamMin: 1, teamMax: 1, blurb: "Fabricate a project and document the materials processes used. (PA-only event.)", image: "/events/materials-process.jpg" },
+  { id: "materials-process", name: "Materials Processes", category: "Engineering & Technology", scope: "pa", teamMin: 1, teamMax: 1, blurb: "Fabricate a project and document the materials processes used. (PA-only event.)", image: "/events/materials-process.jpg", notAtRegionals: true },
   { id: "medical-technology", name: "Medical Technology", category: "Science & Research", scope: "pa", teamMin: 2, teamMax: 6, blurb: "Research a medical technology issue and present it on a digital scientific poster. (PA-only event.)", image: "/events/medical-technology.jpg" },
-  { id: "pin-design", name: "Pin Design", category: "Creative & Design", scope: "pa", teamMin: 1, teamMax: 1, blurb: "Design a fundraising pin benefiting the American Cancer Society. (PA-only event.)", image: "/events/pin-design.jpg" },
-  { id: "rc-off-road-racing", name: "R/C Off-Road Racing", category: "Engineering & Technology", scope: "pa", teamMin: 3, teamMax: 3, blurb: "Build and drive a radio-controlled vehicle through racing and task challenges. (PA-only event.)", image: "/events/rc-off-road-racing.jpg" },
-  { id: "safety-illustration", name: "Safety Illustration", category: "Creative & Design", scope: "pa", teamMin: 1, teamMax: 1, blurb: "Create an illustration that promotes safety in technology. (PA-only event.)", image: "/events/safety-illustration.jpg" },
+  { id: "pin-design", name: "Pin Design", category: "Creative & Design", scope: "pa", teamMin: 1, teamMax: 1, blurb: "Design a fundraising pin benefiting the American Cancer Society. (PA-only event.)", image: "/events/pin-design.jpg", notAtRegionals: true },
+  { id: "rc-off-road-racing", name: "R/C Off-Road Racing", category: "Engineering & Technology", scope: "pa", teamMin: 3, teamMax: 3, blurb: "Build and drive a radio-controlled vehicle through racing and task challenges. (PA-only event.)", image: "/events/rc-off-road-racing.jpg", notAtRegionals: true },
+  { id: "safety-illustration", name: "Safety Illustration", category: "Creative & Design", scope: "pa", teamMin: 1, teamMax: 1, blurb: "Create an illustration that promotes safety in technology. (PA-only event.)", image: "/events/safety-illustration.jpg", notAtRegionals: true },
 ];

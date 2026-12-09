@@ -49,8 +49,13 @@ export function Navbar() {
             className="h-11 w-auto"
             priority
           />
-          <span className="hidden font-display text-base font-bold uppercase leading-tight tracking-[0.08em] text-primary sm:block">
-            Downingtown East
+          <span className="flex flex-col">
+            <span className="hidden font-display text-base font-bold uppercase leading-tight tracking-[0.08em] text-primary sm:block">
+              Downingtown East
+            </span>
+            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-accent">
+              {site.region}
+            </span>
           </span>
         </Link>
 
